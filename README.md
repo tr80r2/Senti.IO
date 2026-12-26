@@ -2,7 +2,7 @@ Senti.IO - веб-приложение для определения тонал�
 
 Бэкенд - FastAPI + Uvicorn.
 Фронтенд - Steamlit.
-Нейросеть и инференс - Transformers + PyTorch
+Нейросеть и инференс  -  Transformers + PyTorch
 
 Ссылка на веб-приложение: https://project-ziinm-1-26-tr80r2.msk1.amvera.tech/
 
